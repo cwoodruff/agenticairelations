@@ -27,6 +27,11 @@ export default {
           surface: 'rgb(var(--color-purple-surface) / <alpha-value>)',
           ink: 'rgb(var(--color-purple-ink) / <alpha-value>)',
         },
+        brand: {
+          green: 'rgb(var(--color-brand-green) / <alpha-value>)',
+          plum: 'rgb(var(--color-brand-plum) / <alpha-value>)',
+          olive: 'rgb(var(--color-brand-olive) / <alpha-value>)',
+        },
         heading: 'rgb(var(--color-heading) / <alpha-value>)',
         body: 'rgb(var(--color-body) / <alpha-value>)',
         muted: 'rgb(var(--color-muted) / <alpha-value>)',
