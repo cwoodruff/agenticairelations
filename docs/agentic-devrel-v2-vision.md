@@ -216,16 +216,18 @@ Version 1 sorts the patterns into three boxes, and its list does not match the b
 - **Read:** does the pattern produce something agents read or use?
 - **Join:** can an agent take part in the activity itself?
 
-A pattern can be yes on both, one or neither. The list follows the book's chapter titles [S21]. I have the titles only, not the text, so every row needs checking against the book's text, and "what changes" is a proposal, not a finding.
+A pattern can be yes on both, one or neither. The list follows the book's chapter titles [S21]. On 4 December 2026 it was checked again against the publisher's table of contents (https://link.springer.com/book/10.1007/979-8-8688-1895-0), which lists the same 37 patterns plus two introductory chapters. I have the titles only, not the text, so every row needs checking against the book's text, and "what changes" is a proposal, not a finding.
+
+The "what changes" entries were revised on 4 December 2026 to apply the rest of this document: the journey (section 4), verifiability and supply-chain principles (section 5), the portfolio order (section 8) and the responsibility table (section 9). Product/Service Development moved from "No" to "Yes" on Read, because the product surface is the thing agents use most directly (section 8).
 
 | Pattern | Read | Join | What changes |
 |---|---|---|---|
-| Reference Documentation | Yes | No | The source of truth. Markdown delivery, explicit errors and deprecations. |
-| SDK | Yes | Yes | Agents call it as well as read it. Typed interfaces, errors that name the remedy, a CLI alongside. |
-| Sample/Example | Yes | No | Complete, runnable, tested on every release. The raw material for evaluations. |
+| Reference Documentation | Yes | No | The source of truth. Clean markdown as well as HTML, versioned, with errors and deprecations stated plainly. |
+| SDK | Yes | Yes | Agents call it as well as read it. Typed interfaces, errors that name the fix, a CLI alongside, and a test mode so results can be checked. |
+| Sample/Example | Yes | No | Complete, runnable and tested on every release, with their own checks included. The raw material for evaluation tasks. |
 | Guide | Yes | No | Still for people. Date and version it; retire stale guides. |
 | Tutorial | Yes | No | As Guide. |
-| Article | Yes | No | The place for judgment and opinion in a named voice. |
+| Article | Yes | No | The place for judgment and opinion in a named voice, written or closely edited by a person who stands behind it. Part of the public record that may influence what agents choose. |
 | Blog Post | Yes | No | As Article. |
 | Book | Yes | No | As Article, where the text is available to models. |
 | Case Study | Yes | No | Evidence for a person, and for an agent asked to compare options. |
@@ -236,21 +238,21 @@ A pattern can be yes on both, one or neither. The list follows the book's chapte
 | Live Streaming | Yes, if recorded | No | Real-time and unscripted is the point; the recording can still be read. |
 | Newsletter | Possibly | No | Human reach first. Whether agents read it depends on where it is published. |
 | Social Media | Possibly | No | As Newsletter. |
-| Forums | Yes | Possibly | Answers become part of the record. Decide and state whether agent-written posts are allowed. |
-| Technical Support | Yes | Yes | Agents ask as well as people. Also the place to learn what the agent got wrong. |
-| Open-Source Project | Yes | Yes | Needs an explicit policy on agent contributions. |
-| Product/Service Development | No | Yes | The core loop. Evaluation failures become product changes. Missing from version 1. |
-| Customer Pre-Sale | No | Yes | The buyer's agent may run the proof of concept. Be ready for it. |
-| Code Review | No | Yes | Reviewing agent-written integrations, where checking effort lands. |
+| Forums | Yes | Possibly | Answers become part of the record agents draw on, so wrong or planted answers spread. Decide, and state, whether agent-written posts are allowed. |
+| Technical Support | Yes | Yes | Agents ask as well as people. Also where the company learns what the agent got wrong; a direct channel for agents to report failure belongs here. |
+| Open-Source Project | Yes | Yes | Needs an explicit, public policy on agent contributions that protects maintainers' time. |
+| Product/Service Development | Yes, the product itself | Yes | The core loop. Evaluation failures become product changes: errors that name the fix, sign-in without a browser, limits, a sandbox, and the controls an agent needs to operate the product safely. Missing from version 1. |
+| Customer Pre-Sale | No | Yes | The buyer's agent may draw up the shortlist and run the proof of concept. Be ready for it. |
+| Code Review | No | Yes | Reviewing agent-written integrations, where the effort of checking lands. Make agent output easy to verify. |
 | Hackathon | No | Yes | Teams build with agents. Judge what was verified, not how much was produced. Collect failure reports. |
 | Workshop | No | Yes | Teach directing and checking an agent on this platform. |
 | Training | No | Yes | As Workshop. |
 | Office Hours | No | Yes | "Bring the transcript": diagnose what the agent did. |
-| Live Playground | No | Only if built for it | A page for people is not a sandbox for agents. That needs programmatic access, isolation and reset. |
+| Live Playground | No | Only if built for it | A page for people is not a sandbox for agents. That needs programmatic access, isolation, and reset, and it doubles as the test mode agents use to check their work. |
 | Survey | No | No | Research with people. Ask how they use agents with the platform; this feeds the task list. |
 | Customer Check-In | No | No | Add a question: what are your agents struggling with? |
 | Ambassadors | No | No | Remain external people, not a staff role. They may contribute to evaluations and skills. |
-| Partnerships | No | No | A new partner type: the companies that build agents and models. |
+| Partnerships | No | No | A new partner type: the companies that build agents and models. DevRel leads this relationship. |
 | Conference | No | No | Presence and trust. Unchanged. |
 | Booth | No | No | As Conference. |
 | Party | No | No | As Conference. |
