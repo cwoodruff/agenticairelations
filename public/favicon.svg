@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" aria-label="Agentic Developer Relations" role="img" viewBox="0 0 64 64"><rect width="64" height="64" fill="#FFF" rx="12"/><g transform="translate(5 18.5) scale(0.058)"><g stroke-linecap="round" stroke-width="9"><line x1="285" x2="467" y1="231" y2="115" stroke="#1E5543"/><line x1="467" x2="649" y1="115" y2="231" stroke="#6F7A3F"/><line x1="285" x2="467" y1="231" y2="352" stroke="#521A43"/><line x1="467" x2="649" y1="352" y2="231" stroke="#521A43"/></g><circle cx="467" cy="115" r="46" fill="#1E5543"/><circle cx="285" cy="231" r="46" fill="#521A43"/><circle cx="649" cy="231" r="46" fill="#521A43"/><circle cx="467" cy="352" r="46" fill="#6F7A3F"/><path fill="none" stroke="#1E5543" stroke-linejoin="round" stroke-width="60" d="M 246 31 L 43 230 L 246 429"/><path fill="none" stroke="#521A43" stroke-linejoin="round" stroke-width="60" d="M 686 31 L 889 230 L 686 429"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Agentic Developer Relations">
+  <rect width="64" height="64" rx="12" fill="#FFFFFF"/>
+  <path d="M 21 13 L 6 32 L 21 51" fill="none" stroke="#1E5543" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 43 13 L 58 32 L 43 51" fill="none" stroke="#521A43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="22" r="5" fill="#1E5543"/>
+  <circle cx="23" cy="32" r="5" fill="#521A43"/>
+  <circle cx="41" cy="32" r="5" fill="#521A43"/>
+  <circle cx="32" cy="42" r="5" fill="#6F7A3F"/>
+</svg>
