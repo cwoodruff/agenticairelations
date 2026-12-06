@@ -123,6 +123,9 @@
   h3 { font-size: clamp(1.25rem, 1.2vw + 0.8rem, 1.625rem); }
   h4 { font-size: 1.25rem; }
 
+  /* Keep line length readable inside the wide site container. */
+  p { max-width: 75ch; }
+
   a { color: rgb(var(--color-primary)); }
 
   ::selection {

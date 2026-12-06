@@ -18,7 +18,7 @@ import Metric from '../components/ui/Metric.astro';
     </p>
   </section>
 
-  <section class="container-prose pb-12 pt-6">
+  <section class="container-site pb-12 pt-6">
     <h2>Constraint one: tool time</h2>
     <p class="mt-5">
       At NVIDIA GTC in March 2026, Jeff Dean described a world in which an
@@ -41,7 +41,7 @@ import Metric from '../components/ui/Metric.astro';
   <section class="section section-alt">
     <div class="container-site">
       <AmdahlBar />
-      <div class="container-prose px-0 mt-6">
+      <div class="mt-6">
         <p>
           If 80% of an integration is tool time, the most any model can do
           for the whole is 1.25×. Removing that overhead entirely would be
@@ -54,7 +54,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section container-site">
-    <div class="container-prose px-0">
+    <div>
       <h2>Measuring tool-time share</h2>
       <p class="mt-5">
         A first reading takes an afternoon:
@@ -81,7 +81,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section section-alt">
-    <div class="container-prose">
+    <div class="container-site">
       <h2>Constraint two: review</h2>
       <p class="mt-5">
         A person still has to check what the agent produced.
@@ -105,19 +105,19 @@ import Metric from '../components/ui/Metric.astro';
     </div>
   </section>
 
-  <section class="section container-site">
+  <section class="section">
     <div class="container-site">
-      <div class="container-prose px-0 mb-4">
+      <div class="mb-4">
         <h2>What the productivity studies do and don't show</h2>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-5 max-w-4xl mx-auto mb-10">
+      <div class="grid md:grid-cols-3 gap-5 mb-10">
         <Metric value="19%" label="Slower with AI tools (measured, early 2025)" deltaDirection="down" />
         <Metric value="20%" label="Faster with AI tools (developers' own estimate)" deltaDirection="up" />
         <Metric value="39 pts" label="Perception vs. reality gap" />
       </div>
 
-      <div class="container-prose px-0">
+      <div>
         <p>
           In <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/" target="_blank" rel="noopener">METR's randomized controlled trial</a> in early 2025,
           sixteen experienced developers working on their own open-source
@@ -145,7 +145,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section section-alt">
-    <div class="container-prose">
+    <div class="container-site">
       <h2>The Jellyfish data</h2>
       <p class="mt-5">
         In 2025 <a href="https://jellyfish.co/blog/jellyfish-openai-team-up-to-measure-impact-of-ai-coding-tools/" target="_blank" rel="noopener">Jellyfish, working with OpenAI</a>, compared
@@ -165,7 +165,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section container-site">
-    <div class="container-prose px-0">
+    <div>
       <h2>What to build, in order</h2>
       <p class="mt-5">
         There are now many ways to publish for agents, and the formats
@@ -217,7 +217,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section section-alt">
-    <div class="container-prose">
+    <div class="container-site">
       <h2>Maturity, by what you know and do</h2>
       <div class="overflow-x-auto mt-6">
         <table class="w-full border-collapse text-left">
@@ -261,7 +261,7 @@ import Metric from '../components/ui/Metric.astro';
   </section>
 
   <section class="section container-site">
-    <div class="container-prose px-0">
+    <div>
       <h2>What this means for DevRel's role</h2>
       <ol class="list-decimal pl-6 mt-5 space-y-4 text-body">
         <li>
