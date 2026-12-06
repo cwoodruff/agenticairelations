@@ -6,6 +6,11 @@ How to decide who handles what.
 
 | Work Type | Route To | Examples |
 |-----------|----------|----------|
+| Architecture, scope, triage, review gate | Mal | Cross-cutting changes, `squad` issue triage, final PR review |
+| Astro pages, layouts, components, theming, diagrams, build integrations | Kaylee | `src/pages`, `src/layouts`, `src/components`, `global.css` tokens, Tailwind, `integrations/agent-readable.mjs`, deploy workflow |
+| Essays, site copy, framework fidelity, voice | Inara | `src/content/essays/*.mdx`, page copy aligned to `docs/agentic-devrel-v2-vision.md`, measurement spec prose |
+| Measurement spec and reference harness | Wash | `docs/measurement-specification.md`, `harness/` code |
+| Tests, build verification, a11y/contrast and link checks | Simon | `harness/test/`, `npm test`, `npm run build` checks, light/dark contrast |
 
 Preset installation adds concrete routes for the configured team. Add or edit rows
 here only when their agent names also exist in the casting registry.
@@ -33,3 +38,13 @@ here only when their agent names also exist in the casting registry.
 5. **"Team, ..." → fan-out.** Spawn all relevant agents in parallel as `mode: "background"`.
 6. **Anticipate downstream work.** If a feature is being built, spawn the tester to write test cases from requirements simultaneously.
 7. **Issue-labeled work** — when a `squad:{member}` label is applied to an issue, route to that member. The Lead handles all `squad` (base label) triage.
+
+## Work Type → Agent
+
+| Work Type | Primary | Secondary |
+|-----------|---------|----------|
+| Lead / Architect | Mal | — |
+| Astro Frontend Engineer | Kaylee | — |
+| Content & Framework Editor | Inara | — |
+| Measurement Harness Engineer | Wash | — |
+| Test Engineer | Simon | — |

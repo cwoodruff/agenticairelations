@@ -36,3 +36,9 @@ Astro 7, `output: 'static'`, MDX and sitemap integrations, Tailwind through Post
 ## Content source
 
 The current framework is `docs/agentic-devrel-v2-vision.md`; site copy follows it. The measurement specification is `docs/measurement-specification.md` (CC BY 4.0), with a reference harness in `harness/` (`npm test`). Version 1 documents are in `docs/archive/` and must not be used as a source for copy. Site source is MIT; essay/framework content is © Chris Woodruff, all rights reserved.
+
+<!-- squad:begin (managed by Squad; do not edit between markers) -->
+## Squad
+
+This project uses Squad. Run `claude --agent squad --mcp-config .mcp.json` (interactive Claude Code does not load project-scoped `.mcp.json` servers until approved, so pass the config explicitly; or delegate to the `squad` subagent) to work with the team defined in `.squad/team.md`. Shared state is served by the `squad_state` MCP server in `.mcp.json`.
+<!-- squad:end -->
